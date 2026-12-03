@@ -44,7 +44,7 @@
   },
   "links": {
     "universalEnabled": true,
-    "universalUrl": "https://play.google.com/store/apps/details?id=com.restore.catalog"
+    "universalUrl": "https://play.google.com/store/apps/details?id=ru.rus.catalog.restore"
   },
   "oneSignal": {
     "enabled": true,
